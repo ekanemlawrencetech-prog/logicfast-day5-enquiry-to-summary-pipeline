@@ -1,0 +1,51 @@
+BRIGHTHOME SERVICES
+DAILY ENQUIRY PROCESSING SUMMARY
+========================================
+Generated: 2026-12-23T17:30:38+01:00
+
+1. PROCESSING OVERVIEW
+Input records: 18
+Successfully processed records: 18
+Records with data-quality issues: 4
+Suspected duplicates (retained): 1
+Processing errors / skipped records: 0
+
+2. CATEGORY COUNTS
+Home cleaning: 8
+Minor household repairs: 5
+Customer complaint: 2
+Other / Unclear: 3
+
+3. HIGH-URGENCY ENQUIRIES (LISTED FIRST)
+- BH-004 | Grace Okafor | Minor household repairs | High-urgency situation requires prompt staff assessment
+- BH-015 | James Wilson | Minor household repairs | High-urgency situation requires prompt staff assessment
+
+4. HUMAN REVIEW QUEUE
+- BH-002 | David Mensah | Pricing or quote must be confirmed by staff
+- BH-004 | Grace Okafor | High-urgency situation requires prompt staff assessment
+- BH-005 | Daniel James | Availability or booking must be confirmed by staff
+- BH-006 | Amanda White | Customer complaint requires staff attention
+- BH-007 | Peter Adams | Request is unclear or outside the listed services
+- BH-010 | Name not provided | Customer record contains data-quality issues
+- BH-011 | Sarah Johnson | Suspected duplicate enquiry
+- BH-012 | Linda Green | Pricing or quote must be confirmed by staff; Customer record contains data-quality issues
+- BH-013 | Robert King | Customer complaint requires staff attention
+- BH-014 | Esther Young | Request is unclear or outside the listed services
+- BH-015 | James Wilson | High-urgency situation requires prompt staff assessment
+- BH-016 | Grace Peters | Pricing or quote must be confirmed by staff
+- BH-017 | Kevin Adams | Request is unclear or outside the listed services; Customer record contains data-quality issues
+- BH-018 | Rose Daniel | Customer record contains data-quality issues
+
+5. RECORD RECONCILIATION
+Input records (18) = processed (18) + processing errors/skipped (0)
+All successfully processed records are retained in cleaned_enquiries.csv.
+Suspected duplicates are flagged, not deleted.
+
+6. PROCESSING ERRORS
+None.
+
+IMPORTANT HANDLING NOTE
+This pipeline uses documented Python keyword rules; it is not AI classification.
+The Day 4 V2 prompt is a separate staff-assisted drafting step.
+A human must review draft replies before sending. Nothing is auto-sent.
+Urgency labels are rule-based triage indicators, not professional safety advice.
